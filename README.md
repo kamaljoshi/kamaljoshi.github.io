@@ -1,1 +1,2 @@
-<img alt="Gemini Ghibli gen of me" src="https://github.com/user-attachments/assets/b8167338-2250-4b80-9457-8f6e023de874" />
+<img alt="Gemini Ghibli gen of me" src="https://github.com/user-attachments/assets/199e9c88-ce9b-408e-a0fa-8d4812afef52" />
+
